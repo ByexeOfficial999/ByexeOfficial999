@@ -20,7 +20,7 @@ Welcome
 <a href="https://tiktok.com/by_exe9"><img title="TikTok" src="https://img.shields.io/badge/TIKTOK-black?style=for-the-badge&logo=tiktok"></a>
 
 ### Our Repository 
-<a href="https://github.com/ByexeOfficial999/schoolnexus"><img title="schoolnexus" src="https://github-readme-stats.vercel.app/api/pin/?username=ByexeOfficial999&repo=schoolnexus&theme=radical"></a>
+<a href="https://github.com/ByexeOfficial999/SimpleChat"><img title="simplechat" src="https://github-readme-stats.vercel.app/api/pin/?username=ByexeOfficial999&repo=simplechat&theme=radical"></a>
 <a href="https://github.com/ByexeOfficial999/py_abstrak"><img title="py_abstrak" src="https://github-readme-stats.vercel.app/api/pin/?username=ByexeOfficial999&repo=py_abstrak&theme=radical"></a>
 <a href="https://github.com/ByexeOfficial999/Otp-Spammer">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=ByexeOfficial999&repo=Otp-Spammer&theme=radical&cache_seconds=86400" />
